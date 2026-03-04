@@ -36,3 +36,23 @@ The goal of this project is to practice real-world DevOps workflow fundamentals.
 
 ```bash
 npm install
+```
+## Build Docker Image
+
+```bash
+docker build -t node-api:v1 .
+```
+## Run Container
+``` bash
+docker run -d -p 3000:4000 -e PORT=4000 --name node-api-container node-api:v1
+```
+## Testing
+
+### Check API response:
+``` bash
+curl localhost:3000
+```
+### View container logs:
+``` bash
+docker logs node-api-container
+```
